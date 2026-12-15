@@ -1,0 +1,24 @@
+{
+  "id": "/ulsan-calendar/",
+  "name": "울사이드 캘린더",
+  "short_name": "울사이드",
+  "description": "울산 행사·축제·전시·공연·체험 일정을 날짜별로 찾아보는 달력",
+  "lang": "ko",
+  "start_url": "/ulsan-calendar/?utm_source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf8ea",
+  "theme_color": "#fbf8ea",
+  "categories": ["lifestyle", "events"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "일정 보기", "url": "/ulsan-calendar/?tab=cal" },
+    { "name": "체험 신청", "url": "/ulsan-calendar/?tab=exp" },
+    { "name": "이번 주말 추천", "url": "/weekend.html" }
+  ]
+}
